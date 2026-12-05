@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer terminal frame within 66dp safe zone (center 54,54; bounds 26..82) -->
+    <path
+        android:fillColor="#131B3A"
+        android:pathData="M32,26 L76,26 A6,6 0 0,1 82,32 L82,76 A6,6 0 0,1 76,82 L32,82 A6,6 0 0,1 26,76 L26,32 A6,6 0 0,1 32,26 Z" />
+    <!-- Top accent bar -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M26,32 A6,6 0 0,1 32,26 L76,26 A6,6 0 0,1 82,32 L82,36 L26,36 Z" />
+    <!-- Neon green terminal chevron + play triangle -->
+    <path
+        android:fillColor="#00F59B"
+        android:pathData="M35,45 L46,54 L35,63 L39,67 L54,54 L39,41 Z" />
+    <path
+        android:fillColor="#00F59B"
+        android:pathData="M56,43 L74,54 L56,65 Z" />
+    <!-- Bottom command prompt bar -->
+    <path
+        android:fillColor="#A855F7"
+        android:pathData="M35,70 L68,70 L68,74 L35,74 Z" />
+</vector>

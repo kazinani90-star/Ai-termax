@@ -1,0 +1,6 @@
+{
+  "name": "AI Auto File Runner",
+  "description": "AI-powered Android project uploader, analyzer, automatic command generator, error fixer, and Termux runner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
